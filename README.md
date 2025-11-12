@@ -1,41 +1,42 @@
-# Lista Encadeada Genérica em C++ (Implementação Orientada a Objetos)
+# Generic Linked List in C++ (Object-Oriented Implementation)
 
-Este projeto consiste na implementação de uma **Lista Encadeada Simples Genérica** utilizando os princípios da Programação Orientada a Objetos (POO) em C++.
+This project consists of the implementation of a **Generic Singly Linked List** using the principles of Object-Oriented Programming (OOP) in C++.
 
-A implementação visa demonstrar o conhecimento em estruturas de dados básicas e a aplicação de conceitos de POO, como herança e *templates* (genéricos).
+The implementation aims to demonstrate knowledge of basic data structures and the application of OOP concepts, such as inheritance and _templates_ (generics).
 
-## Conceitos Demonstrados
+## Demonstrated Concepts
 
-*   **Estrutura de Dados:** Implementação de uma Lista Encadeada Simples, incluindo operações básicas como inserção, remoção, busca e travessia.
-*   **Programação Orientada a Objetos (POO):**
-    *   **Templates (`template <typename T>`):** Permite que a lista armazene qualquer tipo de dado, tornando a estrutura genérica e reutilizável.
-    *   **Herança:** A classe principal (`MinhaListaEncadeada`) herda de uma interface abstrata (`ListaEncadeadaAbstrata`), garantindo a correta implementação dos métodos obrigatórios.
-    *   **Encapsulamento:** Uso de classes para `Elemento` (nó da lista) e tratamento de exceções.
-*   **Gerenciamento de Memória:** Uso de `new` e `delete` para alocação e desalocação dinâmica dos nós da lista.
+*   **Data Structure:** Implementation of a Singly Linked List, including basic operations such as insertion, removal, search, and traversal.
+*   **Object-Oriented Programming (OOP):**
+    *   **Templates (`template <typename T>`):** Allows the list to store any data type, making the structure generic and reusable.
+    *   **Inheritance:** The main class (`MinhaListaEncadeada`) inherits from an abstract interface (`ListaEncadeadaAbstrata`), ensuring the correct implementation of mandatory methods.
+    *   **Encapsulation:** Use of classes for `Elemento` (list node) and exception handling.
+*   **Memory Management:** Use of `new` and `delete` for dynamic allocation and deallocation of list nodes.
 
-## Estrutura do Projeto
+## Project Structure
 
-| Arquivo | Descrição |
-| :--- | :--- |
-| `ListaEncadeadaAbstrata.h` | Interface (classe abstrata) que define os métodos da lista. |
-| `MinhaListaEncadeada.h` | Implementação concreta da lista encadeada. |
-| `Elemento.h` | Classe que representa o nó da lista. |
-| `excecoes.h` | Arquivo para tratamento de erros e exceções. |
-| `main.cpp` | Arquivo de teste para demonstrar o funcionamento da lista. |
+| File | Description |
+| :-- | :-- |
+| `ListaEncadeadaAbstrata.h` | Interface (abstract class) that defines the list methods. |
+| `MinhaListaEncadeada.h` | Concrete implementation of the linked list. |
+| `Elemento.h` | Class that represents the list node. |
+| `excecoes.h` | File for error and exception handling. |
+| `main.cpp` | Test file to demonstrate the list's functionality. |
 
-## Como Compilar e Executar
+## How to Compile and Run
 
-1.  Certifique-se de ter um compilador C++ (como g++) instalado.
-2.  Compile o projeto:
-    ```bash
+1.  Ensure you have a C++ compiler (such as g++) installed.
+2.  Compile the project:
+    
+    ```shell
     g++ -std=c++17 main.cpp -o lista_encadeada_test
     ```
-3.  Execute o teste:
-    ```bash
+    
+3.  Run the test:
+    
+    ```shell
     ./lista_encadeada_test
     ```
+    
 
----
-**Linguagem:** C++
-**Tópicos:** Lista Encadeada, Estruturas de Dados, POO, Templates.
-'''
+**Language:** C++ **Topics:** Linked List, Data Structures, OOP, Templates.
